@@ -1,11 +1,105 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>DoaFácil</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
+
 <body>
-    
+    <header>
+        <a href="index.html" class="logo">DoaFácil</a>
+
+        <nav>
+            <ul class="menu">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#transparencia">Transparência</a></li>
+                <li><a href="#eventos">Eventos</a></li>
+            </ul>
+        </nav>
+
+        <ul class="login">
+            <li><a href="login.html">Fazer login</a></li>
+        </ul>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>Seja bem-vindo ao DoaFácil</h1>
+        <p>Transparência que conecta e transforma.</p>
+        <button onclick="window.location.href='cadastro.html'">Saiba mais</button>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="sobre" id="sobre">
+        <div class="sobre-container">
+
+            <div class="sobre-img">
+                <img src="img/leiada-krozjhen-L7kHt5x_Slc-unsplash.jpg" alt="Imagem ilustrativa sobre doações">
+            </div>
+
+            <div class="sobre-texto">
+                <h2>Sobre o <span>DoaFácil</span></h2>
+                <p>
+                    Acreditamos que pequenas ações, quando organizadas e compartilhadas, têm o poder
+                    de transformar vidas e fortalecer a comunidade.
+                </p>
+                <p>
+                    Aqui, qualquer pessoa pode visualizar rapidamente o que já foi doado,
+                    o que ainda é necessário e como pode ajudar.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="servicos">
+        <h2>Nossos Serviços</h2>
+
+        <div class="cards">
+            <div class="card">
+                <div class="card-icon">📦</div>
+                <h3>Doações Recebidas</h3>
+                <p>Acompanhe tudo o que a igreja recebeu, com registro organizado e acessível.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">📝</div>
+                <h3>Doações Necessárias</h3>
+                <p>Veja o que ainda falta e ajude de forma direcionada e eficiente.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">📊</div>
+                <h3>Inventário</h3>
+                <p>Controle do estoque de itens doados e materiais da igreja.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRANSPARÊNCIA -->
+    <section id="transparencia" class="transparencia">
+        <h2>Transparência das Doações</h2>
+        <p>Veja relatórios claros de entradas, saídas e destino de cada contribuição.</p>
+    </section>
+
+    <!-- EVENTOS -->
+    <section id="eventos" class="eventos">
+        <h2>Eventos e Missas</h2>
+
+        <ul>
+            <li>📅 15/11 — Missa da Juventude</li>
+            <li>📅 20/11 — Ação de Doação de Alimentos</li>
+            <li>📅 25/11 — Encontro para voluntários</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>© 2025 DoaFácil — Transparência que aproxima</p>
+    </footer>
 </body>
 </html>
