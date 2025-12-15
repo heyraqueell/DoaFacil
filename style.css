@@ -1,0 +1,770 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #E8ECF1;
+    color: #000000;
+}
+
+/* UTILS */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* MENU */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: none;
+    background: transparent;
+    transition: 0.3s ease;
+}
+
+header.scrolled {
+    background: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+header.scrolled a {
+    color: #000000;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    color: #ffffff;
+    padding-left: 2rem;
+}
+
+nav {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    font-weight: bold;
+}
+
+.login {
+    list-style: none;
+    margin-right: 0;
+    padding-right: 2rem;
+}
+
+.login a {
+    background-color: #ffffff;
+    color: rgb(51, 51, 204);
+    padding: 6px 16px;
+    border-radius: 18px;
+    font-weight: bold;
+    transition: 0.2s;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.login a:hover {
+    background-color: #33333385;
+    color: #ffffff;
+}
+
+header a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+header a:hover {
+    color: #ffd700;
+}
+/* FIM DO MENU */
+
+
+/* HERO / MAIN */
+.hero {
+    position: relative;
+    height: 90vh;
+    background-image: url("img/doacao.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.35);
+    z-index: 1;
+}
+
+.hero h1,
+.hero p,
+.hero button {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    color: #ffffff;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+}
+
+h1 span {
+    color: #ffd700;
+}
+
+.hero p {
+    color: #ffffff;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+}
+
+.hero button {
+    background: #ffd700;
+    color: #000000;
+    border-radius: 10px;
+    cursor: pointer;
+    border: none;
+    margin-top: 20px;
+    padding: 10px 30px;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background-color: #ffd700;
+}
+
+
+/* SEÇÕES GERAIS */
+section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+
+/* SOBRE NÓS */
+.sobre {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 40px;
+}
+
+.sobre-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 40px;
+}
+
+.sobre-img img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.12);
+}
+
+.sobre-texto {
+    max-width: 600px;
+}
+
+.sobre-texto h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+.sobre-texto p {
+    font-size: 1.2rem;
+    margin-bottom: 16px;
+    line-height: 1.6;
+}
+
+
+/* SERVIÇOS */
+.servicos {
+    min-height: 90vh;
+    padding: 80px 40px;
+    background: #ffffff;
+    border-top: 1px solid #d6d6d6;
+    border-bottom: 1px solid #d6d6d6;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Novo estilo para o link parecer card */
+.card {
+    background: #ffffff;
+    padding: 35px 28px;
+    border-radius: 18px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+    border: 1px solid rgba(0,0,0,0.05);
+    text-decoration: none; /* remove sublinhado */
+    display: block; /* para o link ocupar todo espaço */
+    color: inherit; /* herda a cor do texto padrão */
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* Estilo para o card de destaque */
+.card.destaque {
+    border: 2px solid #ffd700;
+    background: #fffcf0;
+}
+
+.card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 12px;
+    color: #1b1b1b;
+}
+
+.card p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #555;
+}
+
+.card-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: #4A6CF7;
+}
+
+
+/* TRANSPARÊNCIA */
+.transparencia {
+    background: linear-gradient(to bottom right, #4A6CF7, #6F8CFB);
+    color: white;
+}
+
+
+/* =========================================
+   NOVA SEÇÃO DE EVENTOS
+   ========================================= */
+.secao-eventos {
+    background-color: #f3f5f9;
+    padding: 80px 20px;
+    text-align: left; /* Alinhamento do texto padrão */
+}
+
+.secao-eventos .titulo-secao {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.secao-eventos .titulo-secao p {
+    color: #666;
+    margin-top: -10px;
+}
+
+.agenda-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Card Individual do Evento */
+.evento-card {
+    display: flex;
+    align-items: center;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease;
+    gap: 25px;
+}
+
+.evento-card:hover {
+    transform: translateX(5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+/* Bloco da Data (Quadrado) */
+.evento-data {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #eef2ff; /* Azul bem clarinho */
+    color: #4A6CF7;
+    min-width: 80px;
+    height: 80px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+.evento-data .dia {
+    font-size: 1.8rem;
+    line-height: 1;
+}
+
+.evento-data .mes {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Detalhes do Evento */
+.evento-detalhes {
+    flex: 1; /* Ocupa o espaço disponível no meio */
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.evento-categoria {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: #888;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.evento-categoria.destaque-tag {
+    color: #d97706; /* Laranja para destaque */
+}
+
+.evento-detalhes h3 {
+    font-size: 1.3rem;
+    color: #1f2937;
+    margin: 0;
+}
+
+.evento-meta {
+    display: flex;
+    gap: 15px;
+    color: #6b7280;
+    font-size: 0.95rem;
+    margin-top: 4px;
+}
+
+/* Botão de Ação */
+.btn-evento {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 1px solid #4A6CF7;
+    color: #4A6CF7;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+
+.btn-evento:hover {
+    background-color: #4A6CF7;
+    color: #ffffff;
+}
+
+/* Responsividade para Eventos (Celular) */
+@media (max-width: 600px) {
+    .evento-card {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .evento-data {
+        flex-direction: row;
+        width: 100%;
+        height: auto;
+        padding: 10px;
+        gap: 10px;
+        justify-content: flex-start;
+        background: transparent;
+        color: #4A6CF7;
+        padding-left: 0;
+    }
+    
+    .evento-data .dia { font-size: 1.5rem; }
+    
+    .evento-meta {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .evento-acao {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .btn-evento {
+        display: block;
+        text-align: center;
+        width: 100%;
+    }
+}
+
+
+/* CADASTRO (BACKGROUND CLEAN) */
+.cadastro.clean {
+    background: #0f172a;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+.card-cadastro {
+    background: #ffffff;
+    padding: 28px;
+    width: 50%;
+    max-width: 420px;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+.card-cadastro h2 {
+    font-size: 22px;
+    color: #111827;
+    margin-bottom: 8px;
+}
+
+.card-cadastro .sub {
+    color: #4b5563;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+.card-cadastro input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 16px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    font-size: 16px;
+    background: #ffffff;
+    transition: 0.2s;
+}
+
+.card-cadastro input:focus {
+    border-color: #2563eb;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.card-cadastro button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.card-cadastro button:hover {
+    background: #1d4ed8;
+}
+
+.login-link {
+    margin-top: 20px;
+    color: #4b5563;
+    font-size: 14px;
+}
+
+.login-link a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+
+/* LOGIN */
+/* LOGIN - igual ao cadastro */
+.login.clean {
+    background: #0f172a;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.login.clean .card-cadastro {
+    background: #ffffff;
+    padding: 28px;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(2, 6, 23, 0.25);
+    text-align: center;
+}
+
+/* títulos */
+.login.clean h2 {
+    font-size: 22px;
+    color: #0f172a;
+    margin-bottom: 6px;
+}
+
+.login.clean .sub {
+    color: #475569;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* inputs */
+.login.clean input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 14px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    font-size: 15px;
+    background: #ffffff;
+    transition: 0.2s ease;
+}
+
+.login.clean input:focus {
+    border-color: #2563eb;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* botão */
+.login.clean button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.login.clean button:hover {
+    background: #1d4ed8;
+}
+
+/* link */
+.login.clean .login-link {
+    margin-top: 20px;
+    color: #4b5563;
+    font-size: 14px;
+}
+
+.login.clean .login-link a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+    background: none !important;
+    padding: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    display: inline-block;
+}
+
+
+.login.clean .login-link a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+    background-color: #1028c1;
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
+
+
+
+
+/* --- ESTILOS EXTRAS PARA O LOGIN (Guilherme) --- */
+
+/* Link de voltar no topo */
+.login-logo {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    color: #94a3b8; /* Cinza claro */
+    text-decoration: none;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: 0.3s;
+}
+
+.login-logo:hover {
+    color: #ffffff;
+}
+
+/* Animação suave de entrada */
+.fade-in {
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Labels e Inputs */
+.input-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    color: #374151;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+/* Input com Ícone */
+.input-wrapper {
+    position: relative;
+}
+
+.input-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #9ca3af;
+    font-size: 14px;
+}
+
+/* Ajuste do padding do input para não ficar em cima do ícone */
+.login.clean input {
+    padding-left: 40px; /* Espaço para o ícone */
+}
+
+/* Rodapé do formulário (Lembrar e Esqueci senha) */
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin-bottom: 20px;
+    color: #4b5563;
+}
+
+.lembrar-mim {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.lembrar-mim input {
+    width: auto !important; /* Sobrescreve o width 100% padrão */
+    margin: 0 !important;
+}
+
+.esqueci-senha {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.esqueci-senha:hover {
+    text-decoration: underline;
+}
+
+/* Responsividade para celular */
+@media (max-width: 480px) {
+    .login-logo {
+        top: 15px;
+        left: 20px;
+        font-size: 14px;
+    }
+    
+    .card-cadastro {
+        width: 90%;
+        padding: 20px;
+    }
+}
+
+/* --- AJUSTES ESPECÍFICOS DO CADASTRO (Guilherme) --- */
+
+/* Ajuste para o link dos termos dentro do checkbox */
+.termos {
+    margin-top: -5px;
+    margin-bottom: 25px;
+}
+
+.termos span {
+    font-size: 13px;
+    color: #4b5563;
+}
+
+.link-termo {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.link-termo:hover {
+    text-decoration: underline;
+}
+
+/* Garante que o Card de cadastro (que é maior) não corte em telas pequenas */
+.login.clean {
+    overflow-y: auto; /* Permite rolagem se a tela for muito pequena na altura */
+}
