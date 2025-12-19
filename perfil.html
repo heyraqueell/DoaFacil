@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Perfil</title>
+
+    <!-- CSS e JS -->
+    <link rel="stylesheet" href="style-perfil.css">
+    <script src="perfil.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Conteúdo principal -->
+    <main class="container">
+
+        <!-- Voltar para Home -->
+        <header class="topo">
+            <a href="home.html" class="voltar">← Voltar para página inicial</a>
+        </header>
+
+        <!-- Card de perfil -->
+        <section class="card-perfil">
+
+            <!-- Cabeçalho -->
+            <header class="card-header">
+                <h1>Meu Perfil</h1>
+                <p class="subtitulo">Gerencie suas informações pessoais.</p>
+            </header>
+
+            <!-- Foto do usuário -->
+        <section class="perfil-avatar">
+
+            <div class="avatar">
+                <img src="img\avatar-padrao.jpg" alt="Foto de perfil" class="avatar-imagem" id="avatarImagem">
+            </div>
+
+            <div class="avatar-acoes">
+                <label for="uploadFoto" class="botao-secundario">Alterar Imagem</label>
+
+            <input type="file" id="uploadFoto" accept="image/png, image/jpeg, image/jpg" hidden>
+
+
+                <p class="avatar-info"> JPG, JPEG ou PNG. Máximo 2MB.</p>
+            </div>
+
+        </section>
+
+
+            <!-- Formulário de dados pessoais -->
+            <form class="form-perfil" id="formPerfil">
+                <section class="secao-form">
+                    <h2>Dados pessoais</h2>
+
+                    <div class="campo">
+                        <label for="nome">Nome completo</label>
+                        <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo">
+                        <small class="erro" id="erroNome"></small>
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="Digite seu e-mail">
+                        <small class="erro" id="erroEmail"></small>
+                    </div>
+
+                    <div class="campo">
+                        <label for="telefone">Telefone</label>
+                        <input type="text" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+                        <small class="erro" id="erroTelefone"></small>
+                    </div>
+
+                </section>
+
+                <!-- Ações do formulário -->
+                <footer class="form-acoes">
+                    <button type="submit" class="botao-primario">Salvar alterações </button>
+                </footer>
+
+            </form>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
