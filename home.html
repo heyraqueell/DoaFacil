@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DoaFácil</title>
+
+    <!-- CSS e JS -->
+    <link rel="stylesheet" href="home.css">
+    <script src="home.js" defer></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/3.0.0/uicons-bold-rounded/css/uicons-bold-rounded.css"> <!--menu-burguer-->
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/3.0.0/uicons-thin-rounded/css/uicons-thin-rounded.css"> <!--mãozinha-->
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-regular-straight/css/uicons-regular-straight.css'> <!--exit-->
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-thin-straight/css/uicons-thin-straight.css'> <!--user/admin-->
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/3.0.0/uicons-thin-straight/css/uicons-thin-straight.css'> <!--user-->
+    
+    
+
+
+</head>
+
+
+<body>
+  <header class="header-dashboard">
+    <a href="home.html" class="logo">DoaFácil</a>
+
+    <div class="menu-config">
+      <i class="fi fi-br-menu-burger"></i>
+
+      <ul class="dropdown" id="userDropdown">
+        <li class="perfil">
+          <i class="fi fi-ts-user-pen"></i>
+          <a href="perfil.html">Meu Perfil</a>
+        </li>
+
+        <li class="config">
+          <i class="fi fi-ts-admin-alt"></i>
+          <a href="#">Configurações da Conta</a>
+        </li>
+
+        <li class="divider"></li>
+
+        <li class="sair">
+            <i class="fi fi-rs-exit"></i>
+          <a href="index.html">Sair</a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+
+<!-- BEM-VINDO -->
+<section class="welcome">
+  <div class="welcome-card">
+
+    <div class="welcome-content">
+      <span class="welcome-tag">
+        <i class="fi fi-tr-handmade"></i>
+        Plataforma de Transparência
+      </span>
+
+      <h1>
+        Bem-vindo(a), <span id="userName">Usuário</span>!
+      </h1>
+
+      <p>
+        Acompanhe as doações das instituições cadastradas e contribua para
+        causas que transformam vidas. Toda doação é registrada com total
+        transparência.
+      </p>
+    </div>
+
+    <div class="welcome-action">
+      <a href="cadastrar-instituicao.html" class="btn-primary">
+        Cadastrar Instituição
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<section class="instituicoes">
+  <h2>Instituições Cadastradas</h2>
+  <p>Conheça as instituições e acompanhe a transparência das doações em tempo real</p>
+
+  <div id="cards-container"></div>
+</section>
+
+<footer class="footer-dashboard">
+  <p>&copy; 2024 DoaFácil. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
