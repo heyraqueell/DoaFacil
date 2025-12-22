@@ -10,6 +10,15 @@ body {
     color: #000000;
 }
 
+
+/* UTILS */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
 /* MENU */
 header {
     display: flex;
@@ -228,6 +237,9 @@ h2 {
     margin: 0 auto;
 }
 
+
+/* Novo estilo para o link parecer card */
+
 .card {
     background: #ffffff;
     padding: 35px 28px;
@@ -235,12 +247,25 @@ h2 {
     box-shadow: 0 4px 16px rgba(0,0,0,0.08);
     transition: 0.3s ease;
     border: 1px solid rgba(0,0,0,0.05);
+
+    text-decoration: none; /* remove sublinhado */
+    display: block; /* para o link ocupar todo espaço */
+    color: inherit; /* herda a cor do texto padrão */
+
 }
 
 .card:hover {
     transform: translateY(-6px);
     box-shadow: 0 8px 20px rgba(0,0,0,0.12);
 }
+
+
+/* Estilo para o card de destaque */
+.card.destaque {
+    border: 2px solid #ffd700;
+    background: #fffcf0;
+}
+
 
 .card h3 {
     font-size: 1.5rem;
@@ -268,11 +293,167 @@ h2 {
 }
 
 
-/* EVENTOS */
-.eventos ul {
-    list-style: none;
-    font-size: 1.2rem;
-    line-height: 2.2rem;
+
+/* =========================================
+   NOVA SEÇÃO DE EVENTOS
+   ========================================= */
+.secao-eventos {
+    background-color: #f3f5f9;
+    padding: 80px 20px;
+    text-align: left; /* Alinhamento do texto padrão */
+}
+
+.secao-eventos .titulo-secao {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.secao-eventos .titulo-secao p {
+    color: #666;
+    margin-top: -10px;
+}
+
+.agenda-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Card Individual do Evento */
+.evento-card {
+    display: flex;
+    align-items: center;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease;
+    gap: 25px;
+}
+
+.evento-card:hover {
+    transform: translateX(5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+/* Bloco da Data (Quadrado) */
+.evento-data {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #eef2ff; /* Azul bem clarinho */
+    color: #4A6CF7;
+    min-width: 80px;
+    height: 80px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+.evento-data .dia {
+    font-size: 1.8rem;
+    line-height: 1;
+}
+
+.evento-data .mes {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Detalhes do Evento */
+.evento-detalhes {
+    flex: 1; /* Ocupa o espaço disponível no meio */
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.evento-categoria {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: #888;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.evento-categoria.destaque-tag {
+    color: #d97706; /* Laranja para destaque */
+}
+
+.evento-detalhes h3 {
+    font-size: 1.3rem;
+    color: #1f2937;
+    margin: 0;
+}
+
+.evento-meta {
+    display: flex;
+    gap: 15px;
+    color: #6b7280;
+    font-size: 0.95rem;
+    margin-top: 4px;
+}
+
+/* Botão de Ação */
+.btn-evento {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 1px solid #4A6CF7;
+    color: #4A6CF7;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+
+.btn-evento:hover {
+    background-color: #4A6CF7;
+    color: #ffffff;
+}
+
+/* Responsividade para Eventos (Celular) */
+@media (max-width: 600px) {
+    .evento-card {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .evento-data {
+        flex-direction: row;
+        width: 100%;
+        height: auto;
+        padding: 10px;
+        gap: 10px;
+        justify-content: flex-start;
+        background: transparent;
+        color: #4A6CF7;
+        padding-left: 0;
+    }
+    
+    .evento-data .dia { font-size: 1.5rem; }
+    
+    .evento-meta {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .evento-acao {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .btn-evento {
+        display: block;
+        text-align: center;
+        width: 100%;
+    }
+
 }
 
 
@@ -456,4 +637,145 @@ footer {
     padding: 20px;
     color: white;
     text-align: center;
+}
+
+
+
+
+
+/* --- ESTILOS EXTRAS PARA O LOGIN (Guilherme) --- */
+
+/* Link de voltar no topo */
+.login-logo {
+    position: absolute;
+    top: 30px;
+    left: 30px;
+    color: #94a3b8; /* Cinza claro */
+    text-decoration: none;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: 0.3s;
+}
+
+.login-logo:hover {
+    color: #ffffff;
+}
+
+/* Animação suave de entrada */
+.fade-in {
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Labels e Inputs */
+.input-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    color: #374151;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+/* Input com Ícone */
+.input-wrapper {
+    position: relative;
+}
+
+.input-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #9ca3af;
+    font-size: 14px;
+}
+
+/* Ajuste do padding do input para não ficar em cima do ícone */
+.login.clean input {
+    padding-left: 40px; /* Espaço para o ícone */
+}
+
+/* Rodapé do formulário (Lembrar e Esqueci senha) */
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin-bottom: 20px;
+    color: #4b5563;
+}
+
+.lembrar-mim {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.lembrar-mim input {
+    width: auto !important; /* Sobrescreve o width 100% padrão */
+    margin: 0 !important;
+}
+
+.esqueci-senha {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.esqueci-senha:hover {
+    text-decoration: underline;
+}
+
+/* Responsividade para celular */
+@media (max-width: 480px) {
+    .login-logo {
+        top: 15px;
+        left: 20px;
+        font-size: 14px;
+    }
+    
+    .card-cadastro {
+        width: 90%;
+        padding: 20px;
+    }
+}
+
+/* --- AJUSTES ESPECÍFICOS DO CADASTRO (Guilherme) --- */
+
+/* Ajuste para o link dos termos dentro do checkbox */
+.termos {
+    margin-top: -5px;
+    margin-bottom: 25px;
+}
+
+.termos span {
+    font-size: 13px;
+    color: #4b5563;
+}
+
+.link-termo {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.link-termo:hover {
+    text-decoration: underline;
+}
+
+/* Garante que o Card de cadastro (que é maior) não corte em telas pequenas */
+.login.clean {
+    overflow-y: auto; /* Permite rolagem se a tela for muito pequena na altura */
 }
